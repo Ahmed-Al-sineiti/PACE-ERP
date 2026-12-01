@@ -1,4 +1,27 @@
-# PACE ERP
+<p align="center">
+  <img src="assets/pace-network.svg" alt="PACE hub network: 1 sorting center in Obour, 33 hubs, 7 regions and 39 lanes, with parcels moving along the lanes" width="100%">
+</p>
+
+<h1 align="center">PACE ERP</h1>
+
+<p align="center">
+  <b>Parcel And Courier Enterprise</b><br>
+  One ERP for Egypt's shipping companies. Every shipment, from pickup to the customer's door.
+</p>
+
+<p align="center">
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/pace-network.html"><b>▶ Open the interactive network map</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://claude.ai/artifact/DcRq3xpfLxeUhbJ6Qo4BGi"><b>Design system kit</b></a>
+</p>
+
+<p align="center">
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/pace-network.html">
+    <img src="assets/pace-network-tour.gif" alt="A tour of the interactive map: zoom into Greater Cairo and the Delta, colour hubs by region, search for a hub and read its lanes" width="100%">
+  </a>
+</p>
+
+---
 
 **PACE** stands for **Parcel And Courier Enterprise**: an ERP for shipping and courier companies in Egypt.
 
@@ -15,6 +38,23 @@ The final deliverable is a **working front-end prototype**: the real screens of 
 The system is built on a realistic network: one sorting center in Obour, 33 hubs across Egypt's 7 economic regions, and coverage of 344 official districts (qism/markaz) using official government codes.
 
 ![PACE at a glance: track every shipment end to end, 7 modules on one shared Core, 1 sorting center, 33 hubs, 7 regions, 344 districts](assets/pace-infographic.png)
+
+### Network design: from route sketch to live map
+
+The network started as a route plan drawn on a map (left), then became a map generated from the project's master data (right): every hub and lane comes straight from the Locations and Lanes tables.
+
+<table>
+  <tr>
+    <td width="42%" valign="top">
+      <img src="assets/pace-network-routes.png" alt="The original hub network route plan drawn on a map of Egypt">
+      <br><sub><b>Route plan</b> · drawn in Google My Maps. Map data © Google.</sub>
+    </td>
+    <td width="58%" valign="top">
+      <img src="assets/pace-network.svg" alt="The same network generated from the Locations and Lanes tables, with parcels in transit">
+      <br><sub><b>Generated map</b> · built from the Locations and Lanes tables, <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/pace-network.html">open it interactive</a>.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Team Members
 
