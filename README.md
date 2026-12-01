@@ -60,7 +60,7 @@ The network started as a route plan drawn on a map (left), then became a map gen
 
 | Name | Role / Module |
 |---|---|
-| Ahmed Mohamed Alsineiti | **Team Leader** – Core + Operations (Hub Operations: receiving, sorting, transfers, inventory) |
+| Ahmed Mohamed Abdelsllam Alsineiti | **Team Leader** – Core + Operations (Hub Operations: receiving, sorting, transfers, inventory) |
 | Ahlam Magdy Abdelmonem Taha | Merchant Portal |
 | Bardis Mohamed Mohamed AbdelHamid | Operations (Pickup & Delivery Dispatch) + Customer Tracking |
 | Arwa Osama Hamed Aboudeba | Courier App |
