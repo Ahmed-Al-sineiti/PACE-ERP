@@ -14,6 +14,8 @@ The final deliverable is a **working front-end prototype**: the real screens of 
 
 The system is built on a realistic network: one sorting center in Obour, 33 hubs across Egypt's 7 economic regions, and coverage of 344 official districts (qism/markaz) using official government codes.
 
+![PACE at a glance: track every shipment end to end, 7 modules on one shared Core, 1 sorting center, 33 hubs, 7 regions, 344 districts](assets/pace-infographic.png)
+
 ## Team Members
 
 | Name | Role / Module |
