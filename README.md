@@ -68,3 +68,9 @@ Mohamed Kamar
 | **3** | User flows & wireframes | End-to-end flows for each module (pickup, sorting, transfer, delivery, returns, settlements), exception handling, screen list per user group and wireframes |
 | **4** | UI & front-end build | High-fidelity UI and design system, then building the screens in code with mock data |
 | **5** | Front-end prototype & delivery | Completing and connecting all screens, testing the flows end to end, fixes, final documentation and presentation |
+
+## Design System
+
+The PACE design system kit (tokens, components and guidelines) is the visual reference for all modules:
+
+**PACE kit:** https://claude.ai/artifact/DcRq3xpfLxeUhbJ6Qo4BGi
