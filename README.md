@@ -29,11 +29,11 @@
 
 ## Project Overview
 
-Parcel delivery companies in Egypt (like Bosta) move thousands of parcels a day between merchants, branches and customers. When the work is spread across spreadsheets, phone calls and separate tools, parcels get lost, branches don't know what they hold, and nobody can see where a shipment is right now.
+Parcel delivery companies in Egypt move thousands of parcels a day between merchants, branches and customers. When the work is spread across spreadsheets, phone calls and separate tools, parcels get lost, branches don't know what they hold, and nobody can see where a shipment is right now.
 
 PACE is a unified ERP that a shipping company runs its daily work on: one system that follows every parcel from the moment a merchant requests a pickup until it reaches the customer or returns to the merchant. It covers the merchant portal, pickup and delivery dispatch, the courier app, hub operations (receiving, sorting and transfers between branches), master data, finance, and a public tracking page where customers follow their shipments. All modules share one set of statuses, events, permissions and an audit log.
 
-The final deliverable is a **working front-end prototype**: the real screens of each module, built in code and running on mock data, without a backend.
+The final deliverable is a **working front-end prototype**: the real screens of every module, built in code, with connected flows running on realistic mock data.
 
 The system is built on a realistic network: one sorting center in Obour, 33 hubs across Egypt's 7 economic regions, and coverage of 344 official districts (qism/markaz) using official government codes.
 
@@ -105,7 +105,7 @@ Mohamed Kamar
 
 | Week | Focus | Main deliverables |
 |---|---|---|
-| **1** | Research & foundations | Industry research (Bosta and similar companies), user groups, shared statuses and events, glossary, module boundaries |
+| **1** | Research & foundations | Research of Egypt's parcel delivery market, user groups, shared statuses and events, glossary, module boundaries |
 | **2** | Information architecture & network | Delivery network (hubs, lanes, coverage, delivery times), master data structure, permissions, sitemap for each module |
 | **3** | User flows & wireframes | End-to-end flows for each module (pickup, sorting, transfer, delivery, returns, settlements), exception handling, screen list per user group and wireframes |
 | **4** | UI & front-end build | High-fidelity UI and design system, then building the screens in code with mock data |
