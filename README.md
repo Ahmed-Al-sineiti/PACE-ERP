@@ -21,6 +21,27 @@
   </a>
 </p>
 
+<h3 align="center">Inside a hub: the live bin map</h3>
+
+<p align="center">
+  The Hub Operations dashboard, and the <b>Hub now</b> map that sits on it: every sort bin as a 3D block, sized by volume.
+</p>
+
+<p align="center">
+  <img src="assets/hub-ops-dashboard-wireframe.png" alt="Wireframe of the Hub Operations dashboard: KPI cards, the Needs attention list, the Hub now map and the Next 2 hours timeline" width="85%">
+</p>
+
+<p align="center">
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/hub-now.html">
+    <img src="assets/hub-now-tour.gif" alt="The Hub now map in use: switch height and labels, click a section or part to open it, flip to the data view" width="85%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/hub-now.html"><b>▶ Open the interactive Hub now map</b></a><br>
+  <sub>Sample data. Click a section or a part, change Height and Labels, switch between Map and Data.</sub>
+</p>
+
 ---
 
 **PACE** stands for **Parcel And Courier Enterprise**: an ERP for shipping and courier companies in Egypt.
