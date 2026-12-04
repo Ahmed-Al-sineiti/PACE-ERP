@@ -10,7 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/pace-network.html"><b>▶ Open the interactive network map</b></a>
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/case-study/"><b>▶ Read the case study</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/pace-network.html"><b>Open the interactive network map</b></a>
   &nbsp;·&nbsp;
   <a href="https://claude.ai/artifact/DcRq3xpfLxeUhbJ6Qo4BGi"><b>Design system kit</b></a>
 </p>
