@@ -17,6 +17,25 @@
   <a href="https://claude.ai/artifact/DcRq3xpfLxeUhbJ6Qo4BGi"><b>Design system kit</b></a>
 </p>
 
+<h3 align="center">The case study</h3>
+
+<p align="center">
+  From desk research and personas to swimlanes, wireframes and the final interface of every product.
+</p>
+
+<p align="center">
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/case-study/">
+    <img src="assets/case-study-cover.jpg" alt="Cover of the PACE case study: the PACE mark and the Hub Operations dashboard on a laptop" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/case-study/"><b>▶ Read the full case study</b></a><br>
+  <sub>Opens as a web page. Best viewed on a laptop or desktop screen.</sub>
+</p>
+
+<h3 align="center">The network</h3>
+
 <p align="center">
   <a href="https://ahmed-al-sineiti.github.io/PACE-ERP/assets/pace-network.html">
     <img src="assets/pace-network-tour.gif" alt="A tour of the interactive map: zoom into Greater Cairo and the Delta, colour hubs by region, search for a hub and read its lanes" width="100%">
@@ -56,7 +75,7 @@ Parcel delivery companies in Egypt move thousands of parcels a day between merch
 
 PACE is a unified ERP that a shipping company runs its daily work on: one system that follows every parcel from the moment a merchant requests a pickup until it reaches the customer or returns to the merchant. It covers the merchant portal, pickup and delivery dispatch, the courier app, hub operations (receiving, sorting and transfers between branches), master data, finance, and a public tracking page where customers follow their shipments. All modules share one set of statuses, events, permissions and an audit log.
 
-The final deliverable is a **working front-end prototype**: the real screens of every module, built in code, with connected flows running on realistic mock data.
+The graduation deliverable is the full UX and UI design of every module: research, personas, swimlanes, information architecture, user flows, wireframes, the design system and the final interface, with a clickable prototype in Figma. Building the product in code, as an MVP tested with real shipping companies, continues in the **Mega Project**.
 
 The system is built on a realistic network: one sorting center in Obour, 33 hubs across Egypt's 7 economic regions, and coverage of 344 official districts (qism/markaz) using official government codes.
 
@@ -115,24 +134,26 @@ Mohamed Kamar
 - **Master Data:** locations, areas, lanes and other shared reference data.
 - **Finance:** cash on delivery (COD) collection, merchant settlements and fees.
 - **Network design:** hubs, sorting center, coverage areas, lanes and delivery times.
-- **Front-end prototype:** coded screens for every module, connected flows and mock data that behaves like the real system.
+- **Clickable prototype:** the main flows linked in Figma.
+- **Next, in the Mega Project:** the front-end build of every module, then an MVP tested with real shipping companies.
 
 ### Out of scope
-- Backend, real database and APIs (the prototype runs on mock data).
+- Backend, real database and APIs (planned for the Mega Project).
 - International shipping and customs.
 - Warehousing and fulfillment for merchants.
 - Fleet maintenance and HR / payroll.
 - Integration with real payment gateways or real carrier APIs.
 
-## Project Plan (5 Weeks)
+## Project Plan (1 Sep – 4 Dec 2026)
 
-| Week | Focus | Main deliverables |
+| When | Focus | Main deliverables |
 |---|---|---|
-| **1** | Research & foundations | Research of Egypt's parcel delivery market, user groups, shared statuses and events, glossary, module boundaries |
-| **2** | Information architecture & network | Delivery network (hubs, lanes, coverage, delivery times), master data structure, permissions, sitemap for each module |
-| **3** | User flows & wireframes | End-to-end flows for each module (pickup, sorting, transfer, delivery, returns, settlements), exception handling, screen list per user group and wireframes |
-| **4** | UI & front-end build | High-fidelity UI and design system, then building the screens in code with mock data |
-| **5** | Front-end prototype & delivery | Completing and connecting all screens, testing the flows end to end, fixes, final documentation and presentation |
+| **September – mid October** | Research & foundations | Research of Egypt's parcel delivery market, competitive analysis, user groups, personas, shared statuses and events, glossary, module boundaries |
+| **October – early November** | Information architecture & network | Delivery network (hubs, lanes, coverage, delivery times), master data structure, permissions, sitemap for each module |
+| **November** | Swimlanes, user flows & wireframes | Swimlanes for every role, end-to-end flows (pickup, sorting, transfer, delivery, returns, settlements), exception handling, wireframes |
+| **Last two weeks of November** | UI & design system | High-fidelity UI for every product, the shared PACE design system, a clickable prototype in Figma |
+| **5 December** | Graduation discussion | The case study and the presentation |
+| **Next** | Mega Project | Front-end build, MVP, and field testing with shipping companies |
 
 ## Design System
 
