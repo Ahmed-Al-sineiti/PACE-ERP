@@ -160,3 +160,9 @@ Mohamed Kamar
 The PACE design system kit (tokens, components and guidelines) is the visual reference for all modules:
 
 **PACE kit:** https://claude.ai/artifact/DcRq3xpfLxeUhbJ6Qo4BGi
+
+## Figma Designs
+
+- [PACE ERP](https://www.figma.com/design/exP0R76anYWOQX55dEkDUR/PACE-ERP?node-id=26-2)
+- [Merchant & Courier](https://www.figma.com/design/iDFyxlJJnjhygLKQrPHWY0/Maechent-and-Courier?node-id=0-1&p=f&t=EUeAKMGTczsMqS6r-0)
+- [PACE Board](https://www.figma.com/board/GriYWDOfWsSqWvOYT3BTiT/PACE-·-Board?node-id=0-1&t=EUeAKMGTczsMqS6r-1)
